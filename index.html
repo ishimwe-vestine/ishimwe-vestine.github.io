@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishimwe Vestine | Operations Analytics Portfolio</title>
+<meta name="description" content="Operations analytics and workforce planning portfolio of Ishimwe Vestine, MS Business Analytics candidate.">
+<style>
+  :root{--navy:#1F3864;--orange:#E07A1F;--ink:#1d2433;--muted:#5b6577;--bg:#f6f8fb;--card:#fff;--line:#e3e8f0}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:var(--navy)}
+  nav{position:sticky;top:0;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line);z-index:10}
+  nav .in{max-width:980px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:12px 20px}
+  nav b{color:var(--navy)} nav a{margin-left:18px;text-decoration:none;font-size:14px;color:var(--muted)} nav a:hover{color:var(--navy)}
+  header{background:var(--navy);color:#fff;padding:72px 20px 56px}
+  header .in{max-width:980px;margin:auto}
+  header h1{margin:0;font-size:40px} header p.tag{margin:8px 0 0;font-size:18px;opacity:.85}
+  .pills{margin-top:20px} .pill{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:4px 12px;margin:4px 6px 0 0;font-size:13px}
+  main{max-width:980px;margin:auto;padding:0 20px 60px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:32px;margin-top:28px}
+  h2{margin-top:0;color:var(--navy);font-size:26px} h3{color:var(--navy);margin-bottom:6px}
+  .kicker{color:var(--orange);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:20px 0}
+  .stat{background:var(--bg);border-radius:10px;padding:16px;border-left:4px solid var(--orange)}
+  .stat b{display:block;font-size:28px;color:var(--navy)} .stat span{font-size:13px;color:var(--muted)}
+  .step{border-left:3px solid var(--line);padding-left:18px;margin:22px 0}
+  .step h3{margin-top:0}
+  figure{margin:22px 0} figure img{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}
+  figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+  table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0} th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+  th{background:var(--bg);color:var(--navy)} td.win{font-weight:700;color:#1a7f37}
+  pre{background:#0f1726;color:#e6edf3;padding:18px;border-radius:8px;overflow:auto;font-size:12.5px;line-height:1.5}
+  .note{font-size:13px;color:var(--muted);background:var(--bg);padding:12px 14px;border-radius:8px}
+  ul.tight li{margin-bottom:6px}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:30px}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>Ishimwe Vestine</b><div><a href="#about">About</a><a href="#story">Capstone</a><a href="#artifacts">Artifacts</a><a href="#contact">Contact</a></div></div></nav>
+
+<header><div class="in">
+  <h1>Ishimwe Vestine</h1>
+  <p class="tag">Operations Analytics &amp; Workforce Planning · MS Business Analytics Candidate</p>
+  <div class="pills"><span class="pill">Python</span><span class="pill">Forecasting</span><span class="pill">Labor Planning</span><span class="pill">JavaScript Automation</span><span class="pill">Excel</span><span class="pill">Operations Leadership</span></div>
+</div></header>
+
+<main>
+
+<section id="about">
+  <div class="kicker">About Me</div>
+  <h2>Data that changes what happens on the floor</h2>
+  <p>I'm an Area Manager at Amazon, where I lead overnight sort operations at an inbound cross-dock facility, and a Master of Science in Business Analytics candidate at Franklin University. My work sits where operations meet data: every shift I make staffing and flow decisions under time pressure, and I've learned that good decisions start with an honest look at the current state before jumping to a plan.</p>
+  <p>My analytics focus is operational forecasting and workforce planning. I turn messy, real-world system data into simple tools that frontline leaders will actually use, from live tracking sheets to browser-based tools that collect performance data automatically. A model only matters if it changes what someone does at the start of a shift.</p>
+  <p>I'm building toward a career in operations analytics, strategy, and consulting, helping organizations connect data science with the people running the work. I'm especially interested in labor planning, supply chain performance, and decision-support tools that help teams act before problems happen, not after.</p>
+</section>
+
+<section id="story">
+  <div class="kicker">Capstone Story</div>
+  <h2>Getting ahead of the staffing miss</h2>
+  <p>Can a labor plan predict how many hours a department will actually work, and can a simple method do it better than the schedule alone? I studied a full operating year of scheduling and labor data from a high-volume inbound cross-dock to find out.</p>
+
+  <div class="stats">
+    <div class="stat"><b>~1 in 3</b><span>days the schedule landed within ±5% of actual hours</span></div>
+    <div class="stat"><b>+16–21%</b><span>hours worked over schedule during peak season</span></div>
+    <div class="stat"><b>73%</b><span>of absence hours not visible before the day</span></div>
+    <div class="stat"><b>83% / 64%</b><span>days within ±5% with a rolling factor (vs. a 60% goal)</span></div>
+  </div>
+
+  <div class="step">
+    <h3>1 · The Problem</h3>
+    <p>Each week a schedule assigns associates to shifts. Between publication and start of shift, people call off, take voluntary time off, pick up extra time, or swap shifts, and managers react in real time by moving labor and offering extra hours. Across the year, the schedule was within 5% of actual hours on only about one day in three. Peak season ran 16–21% over plan, and the fall ran about 3–10% under it. Every miss in either direction costs money: short shifts leave freight behind, and heavy shifts pay for hours the volume didn't need.</p>
+  </div>
+
+  <div class="step">
+    <h3>2 · The Data Journey</h3>
+    <p>The analysis combined two internal systems, a scheduling system (what was planned) and a labor-management system (what was worked), into one table of department-days. Getting there was most of the work:</p>
+    <ul class="tight">
+      <li><b>Department mismatch.</b> Sort labor was reported under an outbound process but staffed by inbound teams. Before remapping, one department looked about 50% understaffed and another about 130% overstaffed. After remapping, plan and actual matched within about 1%.</li>
+      <li><b>A false alarm.</b> Productivity appeared to drop 60% overnight in August. The cause was renamed process paths with no plan rate, not slower work. Catching that prevented a bad conclusion.</li>
+      <li><b>Data that expires.</b> Shift-level reports are kept for only 31 days, so I wrote a browser script to collect them automatically and keep the history growing.</li>
+      <li><b>When absences become known.</b> I compared the same days captured before and after the shifts ran. 73% of absence hours appeared only on the day, which set a hard rule: models can use only information available before the shift.</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <h3>3 · The Solution</h3>
+    <p>I compared four planning methods using a chronological train/test split (train on earlier months, test on the last three), so no method could learn from the future:</p>
+    <table>
+      <tr><th>Method</th><th>Inbound days within ±5%</th><th>Outbound days within ±5%</th></tr>
+      <tr><td>Schedule only (current practice)</td><td>0%</td><td>29%</td></tr>
+      <tr><td>Fixed day-of-week factor</td><td>0%</td><td>7%</td></tr>
+      <tr><td>Multiple regression (pre-shift inputs)</td><td>1%</td><td>15%</td></tr>
+      <tr><td><b>Rolling 28-day adjustment factor</b></td><td class="win">83%</td><td class="win">64%</td></tr>
+    </table>
+    <p>The simplest adaptive method won. Fixed factors and regression learned from a training period dominated by peak season and carried that bias into the fall. The rolling factor scales each day's schedule by the recent actual-to-scheduled ratio, using only data at least a week old, so it adapts as conditions drift.</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · The Impact</h3>
+    <p><b>Recommendation:</b> replace the single attendance assumption with a rolling adjustment factor applied to each department's schedule before every shift, and split the daily estimate into day and night shifts using a stable observed split (night shift carries about 48% of daily hours).</p>
+    <ul class="tight">
+      <li>Cut forecast error for the largest department by about 76% compared with the schedule alone.</li>
+      <li>Cleared the operational goal of 60% of days within ±5% in both departments, up from about one-third.</li>
+      <li>Shifts the response to staffing gaps from same-day reaction to pre-shift planning.</li>
+    </ul>
+    <p class="note"><b>Limitation:</b> the test period contained no peak season. A rolling factor lags sudden jumps, so the next phase tests it at the start of peak and pairs it with a peak indicator.</p>
+  </div>
+</section>
+
+<section id="artifacts">
+  <div class="kicker">Technical &amp; Visual Artifacts</div>
+  <h2>Selected work</h2>
+
+  <h3>Artifact 1 · Out-of-sample model comparison (Python / matplotlib)</h3>
+  <figure><img src="assets/model_comparison.png" alt="Bar chart comparing four planning methods by percent of test days within plus or minus 5 percent"><figcaption>Share of held-out test days within ±5% of actual hours, by method and department.</figcaption></figure>
+
+  <h3>Artifact 2 · Seasonal drift and peak effect (Python / matplotlib)</h3>
+  <figure><img src="assets/monthly_drift.png" alt="Line chart of monthly median actual-to-scheduled ratio"><figcaption>Monthly median actual ÷ scheduled hours. The error moves from about 1.2 in peak to about 0.9 in the fall.</figcaption></figure>
+  <figure><img src="assets/peak_vs_nonpeak.png" alt="Boxplot of staffing ratio in peak versus non-peak periods"><figcaption>Peak season flips the plan miss from slightly heavy to 16–21% short.</figcaption></figure>
+  <figure><img src="assets/absence_timing.png" alt="Bar chart of share of absences appearing on the day"><figcaption>Before/after schedule comparison: share of absence hours that were not visible in advance.</figcaption></figure>
+
+  <h3>Artifact 3 · Rolling-factor forecast with walk-forward testing (Python)</h3>
+  <p>The key detail is shifting the ratio <i>before</i> computing the rolling mean, so a forecast never sees the outcome it is predicting. <a href="code/rolling_factor_forecast.py">Full file</a></p>
+<pre><code>df["ratio"] = df["actual_hours"] / df["scheduled_hours"]
+# Shift BEFORE rolling so today's forecast never sees today's (or the last week's) outcome.
+df["factor"] = (
+    df.groupby("dept")["ratio"]
+      .transform(lambda s: s.shift(LAG_DAYS).rolling(WINDOW, min_periods=14).mean())
+)
+df["forecast"] = df["scheduled_hours"] * df["factor"]
+
+pct_err = (t["actual_hours"] - pred).abs() / t["actual_hours"]
+days_within_5pct = (pct_err &lt;= 0.05).mean() * 100</code></pre>
+
+  <h3>Artifact 4 · Browser automation for expiring report data (JavaScript / Tampermonkey)</h3>
+  <p>The report tool built its CSV export inside the browser, so there was no file to download programmatically. The script reads the HTML report by stable CSS classes instead of header text, pulls one shift at a time with a pause, and saves progress so a stopped run resumes. Internal details are removed. <a href="code/shift_backfill_excerpt.js">Excerpt</a></p>
+<pre><code>const COLS = [
+  ['Actual Volume', 'actualVolume'],
+  ['Actual Hours',  'actualTimeSeconds'],   // class says seconds; cell shows hours
+  ['Plan Rate',     'planProductivity'],
+  ['% to Plan',     'ratioToPlan']
+];
+doc.querySelectorAll('tr').forEach(tr =&gt; {
+  if (!tr.querySelector('td.actualVolume')) return;
+  const m = tr.querySelector('td.mainProcess'); if (m) main = txt(m);  // rowspan carry-down
+  rows.push([main, core, txt(tr.querySelector('td.lineItemName'))]
+    .concat(COLS.map(([, cls]) =&gt; num(txt(tr.querySelector('td.' + cls))))));
+});</code></pre>
+
+  <p class="note">All figures use ratios and percentages only. Facility names, raw operational volumes, and internal tools are not shown. Data was used with organizational approval for academic purposes.</p>
+</section>
+
+<section id="contact">
+  <div class="kicker">Contact</div>
+  <h2>Let's connect</h2>
+  <p>Open to conversations about operations analytics, workforce planning, and consulting.</p>
+  <p><a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> · <a href="mailto:YOUR-EMAIL">Email</a> · <a href="https://github.com/YOUR-USERNAME">GitHub</a></p>
+</section>
+
+</main>
+<footer>© 2026 Ishimwe Vestine · Built with HTML/CSS and hosted on GitHub Pages</footer>
+</body>
+</html>

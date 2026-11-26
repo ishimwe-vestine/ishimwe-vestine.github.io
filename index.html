@@ -33,11 +33,15 @@
   pre{background:#0f1726;color:#e6edf3;padding:18px;border-radius:8px;overflow:auto;font-size:12.5px;line-height:1.5}
   .note{font-size:13px;color:var(--muted);background:var(--bg);padding:12px 14px;border-radius:8px}
   ul.tight li{margin-bottom:6px}
+  .job{margin:18px 0} .job .hd{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+  .job .hd b{color:var(--navy)} .job .when{color:var(--muted);font-size:13px} .job .org{color:var(--muted);font-size:14px}
+  .job ul{margin:6px 0 0;padding-left:20px} .job li{margin-bottom:4px}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
   footer{text-align:center;color:var(--muted);font-size:13px;padding:30px}
 </style>
 </head>
 <body>
-<nav><div class="in"><b>Ishimwe Vestine</b><div><a href="#about">About</a><a href="#story">Capstone</a><a href="#artifacts">Artifacts</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="in"><b>Ishimwe Vestine</b><div><a href="#about">About</a><a href="#story">Capstone</a><a href="#artifacts">Artifacts</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div></div></nav>
 
 <header><div class="in">
   <h1>Ishimwe Vestine</h1>
@@ -149,6 +153,53 @@ doc.querySelectorAll('tr').forEach(tr =&gt; {
 });</code></pre>
 
   <p class="note">All figures use ratios and percentages only. Facility names, raw operational volumes, and internal tools are not shown. Data was used with organizational approval for academic purposes.</p>
+</section>
+
+<section id="resume">
+  <div class="kicker">Resume</div>
+  <h2>Experience &amp; education</h2>
+
+  <h3>Experience</h3>
+  <div class="job"><div class="hd"><b>Area Manager, Sort Operations</b><span class="when">Jul 2026 – Present</span></div>
+    <div class="org">Amazon · Inbound cross-dock, Texas</div>
+    <ul><li>Lead overnight sort operations, planning labor, line flow, and safety against hourly volume and rate goals.</li>
+    <li>Built a live flow-tracking tool for hourly leader check-ins and launched a role accountability program with standards and a feedback loop.</li>
+    <li>Built a forecasting analysis and browser automation that collects shift-level labor data, the basis of my MS capstone.</li></ul></div>
+
+  <div class="job"><div class="hd"><b>Satellite Communications Soldier</b><span class="when">Feb 2020 – Present</span></div>
+    <div class="org">U.S. Army</div>
+    <ul><li>Configured and maintained tactical satellite and secure radio systems; earned three promotions.</li>
+    <li>Standardized communication protocols and equipment readiness, reducing operational costs by 15%.</li></ul></div>
+
+  <div class="job"><div class="hd"><b>Analysis Manager</b><span class="when">Nov 2023 – Jan 2025</span></div>
+    <div class="org">Amin Logistics · Cincinnati, OH</div>
+    <ul><li>Delivered data-driven recommendations on inventory allocation and transportation planning to leadership.</li>
+    <li>Led compliance audits and corrective actions against federal transportation guidelines.</li></ul></div>
+
+  <div class="job"><div class="hd"><b>IT Service Desk Analyst</b><span class="when">Aug 2023 – Jan 2025</span></div>
+    <div class="org">University of Cincinnati · Cincinnati, OH</div>
+    <ul><li>Resolved 90% of issues within the first hour; wrote 50+ knowledge base articles, cutting repeat incidents by 15%.</li></ul></div>
+
+  <div class="job"><div class="hd"><b>Operations Manager</b><span class="when">May 2021 – Sep 2022</span></div>
+    <div class="org">Motown Management · Columbus, OH</div>
+    <ul><li>Directed daily B2B and D2D operations; standardized workflows that improved efficiency by 20%.</li></ul></div>
+
+  <div class="job"><div class="hd"><b>Process Automation Lead (Volunteer)</b><span class="when">Aug 2023 – Present</span></div>
+    <div class="org">International Christian Fellowship Center · Cincinnati, OH</div>
+    <ul><li>Built Power Automate workflows that cut manual data entry by 50%.</li></ul></div>
+
+  <div class="cols">
+    <div><h3>Education</h3>
+      <div class="job"><b>M.S. Business Analytics</b><div class="org">Franklin University · In progress</div></div>
+      <div class="job"><b>B.B.A., Operations Management &amp; Information Systems</b><div class="org">University of Cincinnati · Dec 2025 · GPA 3.78</div></div>
+    </div>
+    <div><h3>Skills</h3>
+      <ul class="tight"><li><b>Analytics:</b> Python, Excel, Power BI, RStudio, forecasting, Six Sigma</li>
+      <li><b>Automation &amp; Web:</b> JavaScript, Tampermonkey, Power Automate, HTML/CSS, GitHub</li>
+      <li><b>Operations:</b> labor planning, process improvement, team leadership</li></ul>
+    </div>
+  </div>
+  <p class="note">Leadership: President, Warriors @ Amazon (site veteran affinity group) · Camp Coordinator, Serve The City</p>
 </section>
 
 <section id="contact">

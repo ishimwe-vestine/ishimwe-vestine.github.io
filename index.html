@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ishimwe Vestine | Operations Analytics Portfolio</title>
-<meta name="description" content="Operations analytics and workforce planning portfolio of Ishimwe Vestine, MS Business Analytics candidate.">
+<meta name="description" content="Operations analytics and workforce planning portfolio of Ishimwe Vestine, MS Business Analytics.">
 <style>
-  :root{--navy:#1F3864;--orange:#E07A1F;--ink:#1d2433;--muted:#5b6577;--bg:#f6f8fb;--card:#fff;--line:#e3e8f0}
+  :root{--navy:#722F37;--orange:#C9A227;--ink:#1d2433;--muted:#5b6577;--bg:#faf6f6;--card:#fff;--line:#ecdfe0}
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
   a{color:var(--navy)}
   nav{position:sticky;top:0;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line);z-index:10}
   nav .in{max-width:980px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:12px 20px}
   nav b{color:var(--navy)} nav a{margin-left:18px;text-decoration:none;font-size:14px;color:var(--muted)} nav a:hover{color:var(--navy)}
-  header{background:var(--navy);color:#fff;padding:72px 20px 56px}
+  header{background:linear-gradient(135deg,#4E1F26,#722F37);color:#fff;padding:72px 20px 56px}
   header .in{max-width:980px;margin:auto}
   header h1{margin:0;font-size:40px} header p.tag{margin:8px 0 0;font-size:18px;opacity:.85}
   .pills{margin-top:20px} .pill{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:4px 12px;margin:4px 6px 0 0;font-size:13px}
@@ -29,14 +29,28 @@
   figure{margin:22px 0} figure img{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}
   figcaption{font-size:13px;color:var(--muted);margin-top:6px}
   table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0} th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
-  th{background:var(--bg);color:var(--navy)} td.win{font-weight:700;color:#1a7f37}
-  pre{background:#0f1726;color:#e6edf3;padding:18px;border-radius:8px;overflow:auto;font-size:12.5px;line-height:1.5}
+  th{background:#f3e9ea;color:var(--navy)} td.win{font-weight:700;color:#1a7f37}
+  pre{background:#2a1418;color:#e6edf3;padding:18px;border-radius:8px;overflow:auto;font-size:12.5px;line-height:1.5}
   .note{font-size:13px;color:var(--muted);background:var(--bg);padding:12px 14px;border-radius:8px}
   ul.tight li{margin-bottom:6px}
   .job{margin:18px 0} .job .hd{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
   .job .hd b{color:var(--navy)} .job .when{color:var(--muted);font-size:13px} .job .org{color:var(--muted);font-size:14px}
   .job ul{margin:6px 0 0;padding-left:20px} .job li{margin-bottom:4px}
   .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .printbtn{background:#722F37;color:#fff;border:0;border-radius:6px;padding:10px 16px;font-size:14px;cursor:pointer;margin:6px 0 18px}
+  .printbtn:hover{background:#4E1F26}
+  .cv{background:#fff;border:1px solid var(--line);border-radius:12px;padding:32px 36px;font-size:14.5px;line-height:1.55}
+  .cv-name{margin:0 0 6px;font-size:28px;color:var(--ink)}
+  .cv-contact{font-size:14px;color:var(--ink)} .cv a{color:#722F37}
+  .cv h4{color:#722F37;text-transform:uppercase;letter-spacing:.06em;font-size:14px;margin:20px 0 8px}
+  .cv p{margin:0 0 8px} .cv-item{margin:0 0 12px} .cv-item div{color:var(--ink)}
+  .cv ul{margin:6px 0 0;padding-left:22px} .cv li{margin-bottom:3px}
+  @media print{
+    nav,header,footer,section:not(#resume),#resume>.kicker,#resume>h2,#resume>p,.printbtn{display:none!important}
+    body{background:#fff} main{padding:0;max-width:none} section#resume{border:0;padding:0;margin:0;background:#fff}
+    .cv{border:0;padding:0;font-size:11pt} .cv h4{break-after:avoid} .cv-item{break-inside:avoid}
+    @page{margin:0.6in}
+  }
   footer{text-align:center;color:var(--muted);font-size:13px;padding:30px}
 </style>
 </head>
@@ -45,7 +59,7 @@
 
 <header><div class="in">
   <h1>Ishimwe Vestine</h1>
-  <p class="tag">Operations Analytics &amp; Workforce Planning · MS Business Analytics Candidate</p>
+  <p class="tag">Operations Analytics &amp; Workforce Planning · MS Business Analytics</p>
   <div class="pills"><span class="pill">Python</span><span class="pill">Forecasting</span><span class="pill">Labor Planning</span><span class="pill">JavaScript Automation</span><span class="pill">Excel</span><span class="pill">Operations Leadership</span></div>
 </div></header>
 
@@ -54,7 +68,7 @@
 <section id="about">
   <div class="kicker">About Me</div>
   <h2>Data that changes what happens on the floor</h2>
-  <p>I'm an Area Manager at Amazon, where I lead overnight sort operations at an inbound cross-dock facility, and a Master of Science in Business Analytics candidate at Franklin University. My work sits where operations meet data: every shift I make staffing and flow decisions under time pressure, and I've learned that good decisions start with an honest look at the current state before jumping to a plan.</p>
+  <p>I'm an Area Manager at Amazon, where I lead overnight sort operations at an inbound cross-dock facility, and a Master of Science in Business Analytics student at Franklin University. My work sits where operations meet data: every shift I make staffing and flow decisions under time pressure, and I've learned that good decisions start with an honest look at the current state before jumping to a plan.</p>
   <p>My analytics focus is operational forecasting and workforce planning. I turn messy, real-world system data into simple tools that frontline leaders will actually use, from live tracking sheets to browser-based tools that collect performance data automatically. A model only matters if it changes what someone does at the start of a shift.</p>
   <p>I'm building toward a career in operations analytics, strategy, and consulting, helping organizations connect data science with the people running the work. I'm especially interested in labor planning, supply chain performance, and decision-support tools that help teams act before problems happen, not after.</p>
 </section>
@@ -157,49 +171,48 @@ doc.querySelectorAll('tr').forEach(tr =&gt; {
 
 <section id="resume">
   <div class="kicker">Resume</div>
-  <h2>Experience &amp; education</h2>
+  <h2>Resume</h2>
+  <p style="color:var(--muted)">Education, professional experience, and technical capabilities.</p>
+  <button class="printbtn" onclick="window.print()">Print / Save resume as PDF</button>
 
-  <h3>Experience</h3>
-  <div class="job"><div class="hd"><b>Area Manager, Sort Operations</b><span class="when">Jul 2026 – Present</span></div>
-    <div class="org">Amazon · Inbound cross-dock, Texas</div>
-    <ul><li>Lead overnight sort operations, planning labor, line flow, and safety against hourly volume and rate goals.</li>
-    <li>Built a live flow-tracking tool for hourly leader check-ins and launched a role accountability program with standards and a feedback loop.</li>
-    <li>Built a forecasting analysis and browser automation that collects shift-level labor data, the basis of my MS capstone.</li></ul></div>
+  <div class="cv" id="cv">
+    <h1 class="cv-name">Ishimwe Vestine</h1>
+    <div class="cv-contact">Area Manager, Amazon · MS Business Analytics | <a href="mailto:ivestine12@gmail.com">ivestine12@gmail.com</a> | <a href="https://www.linkedin.com/in/ishimwe-vestine">LinkedIn</a> | <a href="https://ishimwe-vestine.github.io">Portfolio</a></div>
 
-  <div class="job"><div class="hd"><b>Satellite Communications Soldier</b><span class="when">Feb 2020 – Present</span></div>
-    <div class="org">U.S. Army</div>
-    <ul><li>Configured and maintained tactical satellite and secure radio systems; earned three promotions.</li>
-    <li>Standardized communication protocols and equipment readiness, reducing operational costs by 15%.</li></ul></div>
+    <h4>Professional Summary</h4>
+    <p>Operations leader and U.S. Army veteran focused on forecasting and workforce planning, turning system data into tools frontline leaders use every shift.</p>
 
-  <div class="job"><div class="hd"><b>Analysis Manager</b><span class="when">Nov 2023 – Jan 2025</span></div>
-    <div class="org">Amin Logistics · Cincinnati, OH</div>
-    <ul><li>Delivered data-driven recommendations on inventory allocation and transportation planning to leadership.</li>
-    <li>Led compliance audits and corrective actions against federal transportation guidelines.</li></ul></div>
+    <h4>Education</h4>
+    <div class="cv-item"><b>Master of Science — Business Analytics</b><div>Franklin University · In progress</div></div>
+    <div class="cv-item"><b>Bachelor of Business Administration — Operations Management &amp; Information Systems</b><div>University of Cincinnati · December 2025 · GPA 3.78</div></div>
 
-  <div class="job"><div class="hd"><b>IT Service Desk Analyst</b><span class="when">Aug 2023 – Jan 2025</span></div>
-    <div class="org">University of Cincinnati · Cincinnati, OH</div>
-    <ul><li>Resolved 90% of issues within the first hour; wrote 50+ knowledge base articles, cutting repeat incidents by 15%.</li></ul></div>
+    <h4>Professional Experience</h4>
+    <div class="cv-item"><b>Amazon — Area Manager, Sort Operations</b><div>July 2026 – Present</div>
+      <ul><li>Lead overnight sort operations at an inbound cross-dock, planning labor, line flow, and safety against hourly volume and rate goals.</li>
+      <li>Built a live flow-tracking tool for hourly leader check-ins and launched a role accountability program with clear standards and feedback.</li>
+      <li>Developed a labor-plan forecasting analysis and browser automation that collects shift-level labor data.</li></ul></div>
+    <div class="cv-item"><b>U.S. Army — Satellite Communications Soldier</b><div>February 2020 – Present</div>
+      <ul><li>Configured and maintained tactical satellite and secure radio systems; earned three promotions.</li>
+      <li>Standardized communication protocols and equipment readiness, reducing operational costs by 15%.</li></ul></div>
+    <div class="cv-item"><b>Amin Logistics — Analysis Manager</b><div>November 2023 – January 2025</div>
+      <ul><li>Delivered data-driven recommendations on inventory allocation and transportation planning to leadership.</li>
+      <li>Led compliance audits and corrective actions against federal transportation guidelines.</li></ul></div>
+    <div class="cv-item"><b>University of Cincinnati — IT Service Desk Analyst</b><div>August 2023 – January 2025</div>
+      <ul><li>Resolved 90% of issues within the first hour; wrote 50+ knowledge base articles, cutting repeat incidents by 15%.</li></ul></div>
+    <div class="cv-item"><b>Motown Management — Operations Manager</b><div>May 2021 – September 2022</div>
+      <ul><li>Directed daily B2B and D2D operations; standardized workflows that improved efficiency by 20%.</li></ul></div>
+    <div class="cv-item"><b>International Christian Fellowship Center — Process Automation Lead (Volunteer)</b><div>August 2023 – Present</div>
+      <ul><li>Built Power Automate workflows that cut manual data entry by 50%.</li></ul></div>
 
-  <div class="job"><div class="hd"><b>Operations Manager</b><span class="when">May 2021 – Sep 2022</span></div>
-    <div class="org">Motown Management · Columbus, OH</div>
-    <ul><li>Directed daily B2B and D2D operations; standardized workflows that improved efficiency by 20%.</li></ul></div>
+    <h4>Selected Academic Project</h4>
+    <p>Staffing Plan Accuracy and Forecasting (MS Capstone): a rolling adjustment factor reached 83% / 64% of days within ±5% of actual labor hours, above a 60% goal.</p>
 
-  <div class="job"><div class="hd"><b>Process Automation Lead (Volunteer)</b><span class="when">Aug 2023 – Present</span></div>
-    <div class="org">International Christian Fellowship Center · Cincinnati, OH</div>
-    <ul><li>Built Power Automate workflows that cut manual data entry by 50%.</li></ul></div>
+    <h4>Technical Skills</h4>
+    <p>Python, Excel, Power BI, RStudio, forecasting, Six Sigma, JavaScript, Tampermonkey, Power Automate, HTML/CSS, GitHub.</p>
 
-  <div class="cols">
-    <div><h3>Education</h3>
-      <div class="job"><b>M.S. Business Analytics</b><div class="org">Franklin University · In progress</div></div>
-      <div class="job"><b>B.B.A., Operations Management &amp; Information Systems</b><div class="org">University of Cincinnati · Dec 2025 · GPA 3.78</div></div>
-    </div>
-    <div><h3>Skills</h3>
-      <ul class="tight"><li><b>Analytics:</b> Python, Excel, Power BI, RStudio, forecasting, Six Sigma</li>
-      <li><b>Automation &amp; Web:</b> JavaScript, Tampermonkey, Power Automate, HTML/CSS, GitHub</li>
-      <li><b>Operations:</b> labor planning, process improvement, team leadership</li></ul>
-    </div>
+    <h4>Leadership</h4>
+    <p>President, Warriors @ Amazon (site veteran affinity group) · Camp Coordinator, Serve The City</p>
   </div>
-  <p class="note">Leadership: President, Warriors @ Amazon (site veteran affinity group) · Camp Coordinator, Serve The City</p>
 </section>
 
 <section id="contact">

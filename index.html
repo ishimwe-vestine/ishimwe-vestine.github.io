@@ -82,7 +82,7 @@
     <div class="stat"><b>~1 in 3</b><span>days the schedule landed within ±5% of actual hours</span></div>
     <div class="stat"><b>+16–21%</b><span>hours worked over schedule during peak season</span></div>
     <div class="stat"><b>73%</b><span>of absence hours not visible before the day</span></div>
-    <div class="stat"><b>83% / 64%</b><span>days within ±5% with a rolling factor (vs. a 60% goal)</span></div>
+    <div class="stat"><b>88% / 70%</b><span>days within ±5% with the recommended method (vs. a 60% goal)</span></div>
   </div>
 
   <div class="step">
@@ -103,26 +103,28 @@
 
   <div class="step">
     <h3>3 · The Solution</h3>
-    <p>I compared four planning methods using a chronological train/test split (train on earlier months, test on the last three), so no method could learn from the future:</p>
+    <p>I compared six planning methods using a chronological train/test split (train on earlier months, test on the last three) and only data available a week ahead, when the schedule is actually built:</p>
     <table>
       <tr><th>Method</th><th>Inbound days within ±5%</th><th>Outbound days within ±5%</th></tr>
       <tr><td>Schedule only (current practice)</td><td>0%</td><td>29%</td></tr>
-      <tr><td>Fixed day-of-week factor</td><td>0%</td><td>7%</td></tr>
-      <tr><td>Multiple regression (pre-shift inputs)</td><td>1%</td><td>15%</td></tr>
-      <tr><td><b>Rolling 28-day adjustment factor</b></td><td class="win">83%</td><td class="win">64%</td></tr>
+      <tr><td>Random forest</td><td>0%</td><td>0%</td></tr>
+      <tr><td>Hybrid: rolling factor × random forest</td><td>78%</td><td>75%</td></tr>
+      <tr><td>Rolling 28-day factor</td><td>83%</td><td>64%</td></tr>
+      <tr><td>Rolling 14-day factor</td><td>85%</td><td>64%</td></tr>
+      <tr><td><b>Exponential smoothing (recommended)</b></td><td class="win">88%</td><td class="win">70%</td></tr>
     </table>
-    <p>The simplest adaptive method won. Fixed factors and regression learned from a training period dominated by peak season and carried that bias into the fall. The rolling factor scales each day's schedule by the recent actual-to-scheduled ratio, using only data at least a week old, so it adapts as conditions drift.</p>
+    <p>Simple adaptive methods beat complex ones. The random forest learned from a training period dominated by peak season and carried that bias into the fall, landing worse than the schedule itself. Exponential smoothing updates an adjustment factor each week, moving it 30% of the way toward the newest actual-to-scheduled ratio, so it follows the seasonal drift. It also held up through peak: 59% / 55% of December days within ±5%, versus 0% for the schedule.</p>
   </div>
 
   <div class="step">
     <h3>4 · The Impact</h3>
-    <p><b>Recommendation:</b> replace the single attendance assumption with a rolling adjustment factor applied to each department's schedule before every shift, and split the daily estimate into day and night shifts using a stable observed split (night shift carries about 48% of daily hours).</p>
+    <p><b>Recommendation:</b> pilot the smoothed adjustment factor for eight weeks, applied when each weekly schedule is built, with a manual adjustment at the start and end of peak. Split each daily estimate into day and night shifts using the stable observed split (night shift carries about 48% of daily hours).</p>
     <ul class="tight">
-      <li>Cut forecast error for the largest department by about 76% compared with the schedule alone.</li>
-      <li>Cleared the operational goal of 60% of days within ±5% in both departments, up from about one-third.</li>
-      <li>Shifts the response to staffing gaps from same-day reaction to pre-shift planning.</li>
+      <li>Cut the average daily miss roughly in half across the full year, from 8.3% to 4.6% of scheduled hours.</li>
+      <li>Raised full-year accuracy from about 35% of days within ±5% to 78% (Inbound) and 56% (Outbound).</li>
+      <li>Showed that plan misses cost labor hours and same-day VET/VTO, not productivity, so the pilot is measured on hours.</li>
     </ul>
-    <p class="note"><b>Limitation:</b> the test period contained no peak season. A rolling factor lags sudden jumps, so the next phase tests it at the start of peak and pairs it with a peak indicator.</p>
+    <p class="note"><b>Limitations:</b> one year with a single peak season, and the method lags sudden changes by one to two weeks. Outbound reaches 56% for the full year, just below the goal. The next step is validating on a second peak.</p>
   </div>
 </section>
 
@@ -131,7 +133,7 @@
   <h2>Selected work</h2>
 
   <h3>Artifact 1 · Out-of-sample model comparison (Python / matplotlib)</h3>
-  <figure><img src="assets/model_comparison.png" alt="Bar chart comparing four planning methods by percent of test days within plus or minus 5 percent"><figcaption>Share of held-out test days within ±5% of actual hours, by method and department.</figcaption></figure>
+  <figure><img src="assets/model_comparison.png?v=3" alt="Bar chart comparing planning methods by percent of test days within plus or minus 5 percent"><figcaption>Share of held-out test days within ±5% of actual hours, by method and department.</figcaption></figure>
 
   <h3>Artifact 2 · Seasonal drift and peak effect (Python / matplotlib)</h3>
   <figure><img src="assets/monthly_drift.png" alt="Line chart of monthly median actual-to-scheduled ratio"><figcaption>Monthly median actual ÷ scheduled hours. The error moves from about 1.2 in peak to about 0.9 in the fall.</figcaption></figure>
@@ -205,7 +207,7 @@ doc.querySelectorAll('tr').forEach(tr =&gt; {
       <ul><li>Built Power Automate workflows that cut manual data entry by 50%.</li></ul></div>
 
     <h4>Selected Academic Project</h4>
-    <p>Staffing Plan Accuracy and Forecasting (MS Capstone): a rolling adjustment factor reached 83% / 64% of days within ±5% of actual labor hours, above a 60% goal.</p>
+    <p>Staffing Plan Accuracy and Forecasting (MS Capstone): exponential smoothing reached 88% / 70% of days within ±5% of actual labor hours, above a 60% goal, and halved the average miss.</p>
 
     <h4>Technical Skills</h4>
     <p>Python, Excel, Power BI, RStudio, forecasting, Six Sigma, JavaScript, Tampermonkey, Power Automate, HTML/CSS, GitHub.</p>
